@@ -1,0 +1,15 @@
+
+services:
+  backend:
+    build: ./backend
+    container_name: careerpilot-backend
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    container_name: careerpilot-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
