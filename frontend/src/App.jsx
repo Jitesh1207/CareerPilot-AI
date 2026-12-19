@@ -42,7 +42,7 @@ function App() {
       setLoading(true)
 
       const response = await fetch(
-        '/api/match-resume',
+        `${import.meta.env.VITE_API_BASE_URL}/match-resume`,
         {
           method: 'POST',
           body: formData,
